@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://www.springframework.org/schema/context
+                           http://www.springframework.org/schema/context/spring-context.xsd">
+                           
+	<bean class="com.spring.springcore.collections.Employee" name="employee1">
+		<property name="name" value="Uvais" />
+		
+		<property name="phones">
+			<list>
+				<value>
+					98897851396
+				</value>
+				<value>
+					98158147973
+				</value>
+				<null/>
+			</list>
+		</property>
+		
+		<property name="addresses">
+			<set>
+				<value>
+					New Delhi
+				</value>
+				<value>
+					Mumbai
+				</value>
+				<value>
+					Banglore
+				</value>
+			</set>
+		</property>
+		
+		<property name="courses">
+			<map>
+				<entry key="Java" value="1 Year"/>
+				<entry key="C++" value="1.5 Year"/>
+				<entry key="Python" value="2 Year"/>
+			</map>
+		</property>
+	</bean>                           
+</beans>

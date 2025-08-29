@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xmlns:util="http://www.springframework.org/schema/util"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://www.springframework.org/schema/context
+                           http://www.springframework.org/schema/context/spring-context.xsd
+                           http://www.springframework.org/schema/util
+                           http://www.springframework.org/schema/util/spring-util.xsd">
+	
+	<util:list list-class="java.util.LinkedList" id="friendsList">
+		<value>Aman</value>
+		<value>Mohit</value>
+		<value>Rohit</value>
+	</util:list>
+	
+	<util:map map-class="java.util.HashMap" id="courseFees">
+		<entry key="Java" value="8000" />
+		<entry key="C++" value="5000" />
+		<entry key="Python" value="6000" />
+	</util:map>
+	
+	<bean class="com.spring.springcore.standalone.collections.Person" name="person1">
+		<property name="friends" ref="friendsList" />
+		<property name="courseFees" ref="courseFees" />
+	</bean>
+	
+
+</beans>
